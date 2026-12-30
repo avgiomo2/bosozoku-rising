@@ -173,3 +173,90 @@ This is a source-linked visual library, not a cleared production asset pack. The
 - Every downloaded file added later must receive an asset ID, creator, source URL, date (if known), licence/permission status, download date and intended use.
 - Rights states: CC / PUBLIC DOMAIN VERIFIED; PERMISSION GRANTED; PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED; or DO NOT USE.
 - This index currently contains source links, not copied third-party image binaries. User-generated project artwork belongs under artwork/generated/ and must be marked PROVISIONAL, APPROVED, or REJECTED.
+
+
+---
+
+## 10. Additional visual leads — research expansion v0.2 (30 December 2026)
+
+These entries expand the library with image-level leads found in a second research pass. They are **not cleared for production reuse** unless a specific licence is stated and verified. Treat social posts and secondary blogs as discovery pointers, not historical authority.
+
+### 10.1 Period bosozoku people, uniforms and group identity
+
+31. **Joji Hashiguchi — *Wild Teens of the World* (1982), bosozoku youth photograph lead**  
+    Discovery page: https://www.facebook.com/LordBelshare999/posts/a-japanese-bosozokubiker-gang-youth-photographed-by-photographer-joji-hashiguchi/1605740721586966/  
+    Image preview: https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=983604557141217  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. The post attributes the photograph to Joji Hashiguchi and the 1982 book *Wild Teens of the World*; verify against the actual publication / photographer archive before treating the attribution as definitive. **Study:** face, hair, uniform wear and the non-costume quality of the period portrait.
+
+32. **Yokogao Magazine — Masayuki Yoshinaga photograph lead**  
+    https://www.yokogaomag.com/editorial/bosozoku-biker-gangs-of-japan  
+    Image preview: http://static1.squarespace.com/static/642fe9d50ff3d476932fc101/t/6623c74a4a463e06c2934741/1713620814132/boso6%2BMasayuki%2BYoshinaga.jpg?format=1500w  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. Credit shown in the editorial context; retain the photographer credit and confirm image-level rights with the publisher. **Study:** real group styling and period visual evidence.
+
+33. **sabukaru — “Bōsōzoku’s Flamboyant Style”**  
+    https://sabukaru.online/articles/the-fast-and-the-furiously-japans-bszoku  
+    Image preview: https://images.squarespace-cdn.com/content/v1/57825361440243db4a4b7830/21a7be9d-a731-4ea7-84f8-52728017216d/02687cdec38768601e3f29d8a4875cd0-japanese-gangster-biker-photos.jpg  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. **Study:** garment silhouette, embroidered surfaces and styling. Use the article to trace original credits rather than treating the repost as the source.
+
+34. **The Japan Times — Tokkōfuku feature (revisit)**  
+    https://features.japantimes.co.jp/tokkofuku/  
+    **Status:** SOURCE PAGE / EDITORIAL IMAGES — RIGHTS UNVERIFIED. **Study:** garment construction, historical context and how to avoid turning Hiroshi's old uniform into fantasy costume.
+
+### 10.2 Motorcycle geometry and individual builds
+
+35. **Bike-urious — 1981 Honda CB400T Bosozoku**  
+    https://www.bike-urious.com/bosozoku-1981-honda-cb400t/  
+    Image preview: https://i0.wp.com/www.bike-urious.com/wp-content/uploads/Honda-CB400T-Bosozuku-Front-left.jpg?fit=1164%2C857&ssl=1  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. **Study:** front three-quarter silhouette, cowl proportions and the relationship between the base production motorcycle and its custom additions. This is a later example, not automatically a 1970s build.
+
+36. **Bike-urious — 1978 Honda CB750F Bosozoku**  
+    https://www.bike-urious.com/bosozoku-1978-honda-cb750f/  
+    Image preview: https://www.bike-urious.com/wp-content/uploads/Honda-CB750F-Bosozoku-Right-Side.jpg  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. **Study:** side profile, fairing, seat/backrest and exhaust proportions. Useful as a build reference; verify model-year details independently.
+
+37. **Japanese Nostalgic Car — “Boso Bikes: Violent Running Tribe!”**  
+    https://japanesenostalgiccar.com/boso-bikes-violent-running-tribe/  
+    Image preview: http://japanesenostalgiccar.com/wordpress/wp-content/uploads/2008/01/433_bike.jpg  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. **Study:** period bike customisation and the diversity of individual machines.
+
+38. **Deadbeat Customs — Bosozoku motorcycles and culture (image sequence)**  
+    https://deadbeatcustoms.com/bosozoku-motorcycles-culture  
+    Image lead: https://cdn11.bigcommerce.com/s-zsz1m/images/stencil/original/image-manager/blog-3023-05.jpg  
+    Additional image lead: https://cdn11.bigcommerce.com/s-zsz1m/images/stencil/original/image-manager/blog-3023-02.jpg  
+    **Status:** PRIVATE RESEARCH ONLY — RIGHTS UNVERIFIED. **Study:** component vocabulary and silhouette only; distinguish modern interpretations from period evidence.
+
+39. **NOS Honda 1975–77 CB400F backrest / sissy bar part**  
+    https://www.nospartsnow.com/nos-honda-1975-77-cb400-f-seat-back-rest-sissy-bar-pad-connecticut-cycle-41140/  
+    **Status:** COMMERCIAL PART LISTING — RIGHTS UNVERIFIED. **Study:** period accessory form and approximate scale; not a complete motorcycle reference.
+
+### 10.3 Tokyo and the ordinary city around 2000
+
+40. **Mitsugu Ohnishi — *Tokyo Heat Map 1997–2004***  
+    https://zen-foto.jp/en/book/tokyo-heat-map-1997-2004  
+    **Status:** PHOTOGRAPHER / PUBLISHER COPYRIGHT — PRIVATE RESEARCH ONLY. **Study:** colour, ordinary street life, older neighbourhoods and the period texture of Tokyo. A particularly relevant time window for the story.
+
+41. **Steven West — *The Streets of Tokyo 2001–2004***  
+    https://www.lensculture.com/projects/163205-the-streets-of-tokyo-2001-2004  
+    **Status:** PHOTOGRAPHER COPYRIGHT — PRIVATE RESEARCH ONLY. **Study:** street-level clothing, transport, signage, people and everyday city details at almost exactly the story's date.
+
+42. **Tokyo disposable-camera photographs, September 2004 — community image lead**  
+    https://www.reddit.com/r/japanpics/comments/1fl88gk/some_more_of_tokyo_20_years_ago_taken_with_a/  
+    Image preview: https://preview.redd.it/some-more-of-tokyo-20-years-ago-taken-with-a-disposable-v0-k5c927kemxpd1.jpg?width=640&crop=smart&auto=webp&s=e5100a268bd640197d2d44394f5166a65c5ecba9  
+    **Status:** USER-POSTED IMAGE — RIGHTS / AUTHORSHIP UNVERIFIED. **Study:** informal period snapshots and mundane details only; identify the original photographer and obtain permission before reuse.
+
+43. **Toshio Shibata — *Boundary Hunt* (2000–2004) lead**  
+    https://collectordaily.com/toshio-shibata-boundary-hunt/  
+    **Status:** PHOTOGRAPHER / PUBLISHER COPYRIGHT — PRIVATE RESEARCH ONLY. **Study:** infrastructure, engineered landscape, river edges and the uneasy relationship between built structures and nature. Not a documentary record of the fictional town.
+
+44. **Brian Brown — Sumida street photography**  
+    https://www.brianbrownfilm.com/blog/sumida-street-and-travel-photography-in-tokyo-japan  
+    Image preview: http://static1.squarespace.com/static/600d6b502c69ea16574c040d/650e8ed6742614068bbdc5fb/68af55b3b82e32259f219cdb/1780409040663/Sumida+City+Street+and+Travel+Photography+in+Tokyo+Japan+Los+Angeles+Photographer+Brian+Brown+%286%29.jpg?format=1500w  
+    **Status:** PHOTOGRAPHER COPYRIGHT — PRIVATE RESEARCH ONLY. **Study:** contemporary street layout and river-city relationships only; do not mistake it for 2000–2004 evidence.
+
+### 10.4 Research cautions added in v0.2
+
+- Social-media reposts, image-search previews and commercial blogs are discovery routes, not proof of date, authorship or licence.
+- A photograph described as “bosozoku” may be from a later decade or a contemporary recreation. Record the date separately from the page publication date.
+- For Hiroshi's 1970s–80s past, prioritise dated archival books, photographer archives, museum collections and Japanese-language primary material.
+- For the early-2000s present, prioritise work made between 1998 and 2004; contemporary Tokyo photographs are useful for spatial reference only, not for period details such as phones, vehicles, signage or clothing.
+- The next collection pass should focus on primary Japanese archives and individual image records, especially 1970s–80s gang portraits, period Honda/Kawasaki/Suzuki base motorcycles, and 1998–2004 riverside industrial suburbs.
