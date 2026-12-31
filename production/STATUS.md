@@ -11,10 +11,10 @@
 |---|---|---|
 | Story / shot list | BASELINE | Transcribed; no story invention permitted. |
 | S01 generated frame | PROVISIONAL | Reveals more of Hiroshi than specified; not final composition. Image binary still needs to be added. |
-| Hiroshi model sheet | NOT STARTED | Must visibly read as 52. |
-| Researcher model sheet | NOT STARTED | Late 20s. |
-| Monk model sheet | NOT STARTED | 40s. |
-| Suited Man model sheet | NOT STARTED | 60s. |
+| Hiroshi model sheet | PROVISIONAL (GEN-CAST-001 v1) | Fails the age lock: reads far younger than 52. Redo requested in `production/prompts/02-hiroshi-redo-and-layers.md`. |
+| Researcher model sheet | PROVISIONAL (GEN-CAST-001 v1) | Late 20s. First pass on the shared cast sheet; owner review pending. |
+| Monk model sheet | PROVISIONAL (GEN-CAST-001 v1) | 40s. First pass on the shared cast sheet; owner review pending. |
+| Suited Man model sheet | PROVISIONAL (GEN-CAST-001 v1) | 60s. First pass on the shared cast sheet; owner review pending. |
 | Hiroshi motorcycle sheet | NOT STARTED | 1970s Japanese 400cc bosozoku conversion. |
 | Environment sheets | NOT STARTED | Eel shop, temple storehouse, river, overpass, government compound. |
 | Cleared external reference images | NONE | Links and visual research notes only until rights are established. |

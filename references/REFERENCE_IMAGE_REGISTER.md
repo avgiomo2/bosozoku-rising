@@ -27,6 +27,7 @@ This register separates **research links** from image files cleared for producti
 | REF-BOSO-001 | Bosozoku bikes / group culture | Return of the Cafe Racers (link above) | Editorial source; reuse not cleared | SOURCE ONLY | URL only |
 | REF-BOSO-002 | Tokkōfuku / styling | Highsnobiety / Estevan Oriol (link above) | Editorial source; reuse not cleared | SOURCE ONLY | URL only |
 | GEN-S01-001 | S01 exploratory frame | Generated for this project | Original generated asset; binary not yet committed | PROVISIONAL | pending |
+| GEN-CAST-001 | Cast model sheet v1 (Hiroshi, Researcher, Monk, Suited Man) | Generated for this project by the owner with ChatGPT image generation | Owner-supplied generated asset (OpenAI terms) | PROVISIONAL | `characters/cast-sheets/provisional/GEN-CAST-001_model-sheet_v1.webp` |
 
 ## Needed visual reference packs
 1. Tokkōfuku: front/back construction, collar, sleeve, embroidery placement, fabric wear.
